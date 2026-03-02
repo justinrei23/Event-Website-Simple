@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Website</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="keywords" content="Event Website, Events, Conference, Workshop">
+    <meta name="description"
+        content="A website for managing and promoting events, including conferences and workshops.">
+    <meta name="author" content="Justin">
+    <!-- Meta Tags, Title, and CSS Links-->
+</head>
+
+<body>
+    <div class="container">
+        <div class="nav-bar">
+            <nav>
+                <a href="#home-page">Home</a>
+                <a href="#about-page">About</a>
+                <a href="#event-page">Event</a>
+                <a href="#book-form">Contact</a>
+            </nav>
+        </div>
+        <h1>Event Website</h1>
+        <p>Welcome to our Event Website! on this website, you can book for our services like birthday event, wedding
+            event, special occasion, or even valentine's venue. Everything we can do for you as you give and tell what
+            we have to do. Feel free to look around on our site!</p>
+        <hr>
+        <section id="home-page">
+            <h2>Home</h2>
+            <p>This is the Home Page of our Event Website, you can find our latest News or Posts regarding to our
+                Events and Services!</p>
+            <hr>
+            <div class="images-posts">
+                <img src="./Pictures/birthday.jpg" alt="Event Image 1" class="event-image">
+                <img src="./Pictures/valentines.jpg" alt="Event Image 2" class="event-image">
+                <img src="./Pictures/wedding.jpg" alt="Event Image 3" class="event-image">
+            </div>
+            <div class="detail-container">
+                <details class="detail1">
+                    <p class="bio1">This is a 10th Birthday Celebration for a son of our couple, meet "Ms. Shaira" and
+                        "Mr. Alex",
+                        Located at Santa Rosa, Laguna Venue... They take us to make up their Birthday Celebration Venue
+                        for
+                        their son, and everything went very well and The Party goes fun!
+                    </p>
+                </details>
+
+                <details class="detail1">
+                    <p class="bio1">
+                        A very special valentine's day for our couple. Meet "Ma'am Krish" and "Sir, Henrich" -- Sir
+                        Henrich Asked us to make the valentine's for their very special date and unique surprise!, Ma'am
+                        Krish went very emotional because she never experienced this kind of surprise and we love that
+                        at this point, we made a woman felt super warm.
+                    </p>
+                </details>
+
+                <details class="detail1">
+                    <p class="bio1">
+                        Awaiting very special day for our new married couple, please meet "Ms. Akira" and "Mr. Martin",
+                        for their very await day and future goals! We are so happy that we are who assigned to design
+                        and make the venue very special and engaging for the guests and also for the Couple.
+                    </p>
+                </details>
+            </div>
+        </section>
+        <section id="about-page">
+            <h2>About</h2>
+            <p>This is the About Page of our Event Website, where you can learn more about our company, our mission,
+                and our team.</p>
+            <hr>
+        </section>
+        <section id="event-page">
+            <h2>Book Event</h2>
+            <p>This is where you can book an event for your special occasion. Select from our available event types
+                and fill out the requirements.</p>
+            <hr>
+            <form id="book-form">
+                <label for="event-type" id="Event-Type-Label">Select Event Type:</label>
+                <br><br>
+                <input type="radio" id="Wedding" name="event-type" value="Wedding">
+                <label for="Wedding">Wedding</label>
+
+                <input type="radio" id="Birthday-Party" name="event-type" value="Birthday Party">
+                <label for="Birthday-Party">Birthday Party</label>
+
+                <input type="radio" id="Valentines-Date" name="event-type" value="Valentines-Date">
+                <label for="Valentines-Date">Valentine's Date</label>
+
+                <input type="radio" id="Concert" name="event-type" value="Concert">
+                <label for="Concert">Concert</label>
+
+                <input type="radio" id="Special-Occasion" name="event-type" value="Special Occasion">
+                <label for="Special-Occasion">Special Occasion</label>
+
+                <input type="text" id="event-name1" name="event-name" placeholder="Other Event Name">
+                <input type="submit" value="Submit" id="event-submit">
+
+                <br><br>
+
+                <label for="event-date" id="event-date-label">Event Date:</label>
+
+                <input type="date" id="event-date" name="event-date">
+                <br><br>
+                <input type="submit" value="Book Event" id="event-date-submit">
+            </form>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
